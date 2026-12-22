@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="278" viewBox="0 0 480 278">
+<title>FixNear booking total calculated in Python</title>
+<defs>
+<linearGradient id="edge"><stop stop-color="#4dbdff"/><stop offset="1" stop-color="#805aff"/></linearGradient>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080c16"/><stop offset="1" stop-color="#14142e"/></linearGradient>
+<clipPath id="type"><rect class="typing" x="61" y="148" width="395" height="38"/></clipPath>
+<style>
+.typing{animation:type 7s steps(33,end) infinite}
+@keyframes type{0%,8%{width:0}50%,100%{width:395px}}
+.result{animation:show 7s ease infinite}
+@keyframes show{0%,51%,99%,100%{opacity:0}58%,92%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.typing,.result{animation:none}}
+</style></defs>
+<rect x="2" y="2" width="476" height="274" rx="18" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+<g font-family="monospace" font-size="19" fill="#deebff">
+<circle cx="27" cy="28" r="5" fill="#7bcfff"/><circle cx="45" cy="28" r="5" fill="#668aff"/><circle cx="63" cy="28" r="5" fill="#aa8aff"/>
+<text x="240" y="34" font-size="16" text-anchor="middle" fill="#b9c7e6">fixnear / booking.py</text>
+<path d="M3 54H477M24 201H456" stroke="#293452"/>
+<g fill="#7786a8"><text x="25" y="96">1</text><text x="25" y="134">2</text><text x="25" y="172">3</text></g>
+<text x="63" y="96">base_price = <tspan fill="#65daff">500</tspan></text>
+<text x="63" y="134">visit_charge = <tspan fill="#65daff">100</tspan></text>
+<text x="63" y="172" clip-path="url(#type)"><tspan fill="#bd9eff">total</tspan> = base_price + visit_charge</text>
+<text x="25" y="246" fill="#87aaff">&gt;_</text>
+<g class="result"><text x="65" y="246" fill="#e6f2ff">Booking total</text><text x="451" y="246" text-anchor="end" fill="#72ead6">INR 600.00</text></g>
+</g></svg>
