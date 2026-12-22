@@ -30,3 +30,23 @@
 <br>
 
 ---
+## 👨‍💻 About Me
+
+<img align="right" width="38%" src="./fixnear-workflow.svg" alt="FixNear Workflow" />
+
+I'm **Santhosh A**, a Computer Science and Engineering graduate and Python Full Stack Developer based in Tamil Nadu, India.
+
+I enjoy building web applications, designing REST APIs and solving real-world problems through software.
+
+### More About Me
+
+- 🎓 B.E. Computer Science and Engineering
+- 🚀 Built [FixNear](https://github.com/santhosh-1o/FixNear)
+- 🌱 Exploring backend architecture and system design
+- 💬 Ask me about Python, Django, React and SQL
+- 💼 Open to full-time developer opportunities
+- ⚽ Football enthusiast and Messi fan
+
+<br clear="both">
+
+---
