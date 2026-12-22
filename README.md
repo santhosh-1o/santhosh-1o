@@ -50,3 +50,32 @@ I enjoy building web applications, designing REST APIs and solving real-world pr
 <br clear="both">
 
 ---
+## 🛠️ Tech Stack
+
+### Programming & Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,django&theme=dark" />
+  <img src="https://img.shields.io/badge/Django_REST_Framework-0D1117?style=for-the-badge&logo=django&logoColor=44B78B" height="48" />
+  <img src="https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge&logo=fastapi&logoColor=58A6FF" height="48" />
+</p>
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react&theme=dark" />
+</p>
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" />
+</p>
+
+### Tools & Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vite,npm&theme=dark" />
+</p>
+
+---
