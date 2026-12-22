@@ -220,3 +220,33 @@ I enjoy building responsive web applications, designing REST APIs and developing
 <br>
 
 ---
+## 🐍 Contribution Snake
+
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/santhosh-1o/santhosh-1o/snake-output/snake.svg"
+    width="100%"
+    alt="Santhosh's Contribution Snake"
+  />
+</div>
+
+<br>
+
+---
+<!-- Crystal Code Footer -->
+
+<div align="center">
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1500&color=58A6FF&center=true&vCenter=true&width=700&lines=Thanks+for+visiting+my+profile!;Let's+build+something+amazing+together.;Always+learning.+Always+building." alt="Closing Animation" />
+
+  <br><br>
+
+  <a href="mailto:santhoshanbarasan6@gmail.com">
+    <img src="https://img.shields.io/badge/Let's_Connect-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Let's Connect" />
+  </a>
+
+  <br><br>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:8B5CF6&height=130&section=footer&animation=fadeIn" width="100%" alt="Footer" />
+
+</div>
